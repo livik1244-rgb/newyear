@@ -188,7 +188,7 @@
       margin-top: clamp(22px, 4.5vh, 42px);
       font-family: 'Quicksand', sans-serif;
       font-weight: 700;
-      font-size: clamp(0.96rem, 3.5vw, 1.22rem);
+      font-size: clamp(0.94rem, 3.4vw, 1.2rem);
       color: #8c2f4f;
       max-width: 92vw;
       line-height: 1.45;
@@ -664,7 +664,7 @@
       .jar-you-row { justify-content: center; }
     }
 
-    /* ================= SCREEN 5: 5 SQUAD CARDS / PHOTOS + DIWALI BLINKING HEARTS ================= */
+    /* ================= SCREEN 5: 6 SQUAD CARDS / PHOTOS + DIWALI BLINKING HEARTS ================= */
     #screen-photos {
       background: #fff1f6;
       gap: 22px;
@@ -711,13 +711,13 @@
     }
 
     .photo-strip-wrap {
-      max-width: 1140px;
+      max-width: 820px;
       width: 100%;
     }
 
     .photo-strip {
       display: grid;
-      grid-template-columns: repeat(5, 1fr);
+      grid-template-columns: repeat(3, 1fr);
       gap: 14px;
       width: 100%;
     }
@@ -762,7 +762,7 @@
 
     .vip-name {
       font-family: 'Playfair Display', serif;
-      font-size: 1.35rem;
+      font-size: 1.4rem;
       font-weight: 700;
       letter-spacing: 0.8px;
     }
@@ -798,7 +798,7 @@
       font-size: clamp(1.15rem, 3.5vw, 1.85rem);
       color: #8f1660;
       text-align: center;
-      max-width: 760px;
+      max-width: 780px;
       min-height: 2.6em;
       line-height: 1.35;
     }
@@ -821,14 +821,9 @@
       box-shadow: 0 4px 12px rgba(123, 31, 91, 0.14);
     }
 
-    @media (max-width: 820px) {
+    @media (max-width: 680px) {
       .photo-strip {
         grid-template-columns: repeat(2, 1fr);
-      }
-      .photo-frame:last-child {
-        grid-column: span 2;
-        width: 52%;
-        justify-self: center;
       }
       .pixel-heart { width: 50px; height: 46px; }
     }
@@ -938,7 +933,7 @@
     }
 
     .award-inner {
-      max-width: 820px;
+      max-width: 840px;
       width: 100%;
       padding: 20px 18px;
     }
@@ -961,9 +956,9 @@
 
     .award-recipient {
       font-family: 'Great Vibes', cursive;
-      font-size: clamp(2.2rem, 6.4vw, 3.85rem);
+      font-size: clamp(2.1rem, 6vw, 3.6rem);
       color: #1f1747;
-      line-height: 1.22;
+      line-height: 1.24;
       margin-bottom: 10px;
     }
 
@@ -1050,7 +1045,7 @@
       <span class="surprise-btn-label">SURPRISE</span>
     </button>
 
-    <p class="squad-note">(for Khushi, Zeshan, Saksham, Ayanokoji &amp; Shubham ✨🥂)</p>
+    <p class="squad-note">(for Khushi, Zeshan, Saksham, Bishnu, Shubham &amp; Chiku ✨🥂)</p>
   </section>
 
   <!-- ================= SCREEN 2: GIFT BOX HUB ================= -->
@@ -1090,7 +1085,7 @@
             <span>Jar</span>
           </button>
 
-          <!-- 3. Squad Cards / 5 Photos -->
+          <!-- 3. Squad Cards / 6 Photos -->
           <button class="gift-item" onclick="openPhotosScreen()" title="Open Squad Cards">
             <svg width="46" height="46" viewBox="0 0 64 64">
               <rect x="10" y="18" width="44" height="32" rx="7" fill="#f6bfd0" stroke="#c85c7e" stroke-width="2.5"/>
@@ -1234,7 +1229,7 @@
     <div class="tulips-footer" id="tulipsFooter"></div>
   </section>
 
-  <!-- ================= SCREEN 5: 5 SQUAD CARDS / PHOTOS + BLINKING HEARTS ================= -->
+  <!-- ================= SCREEN 5: 6 SQUAD CARDS / PHOTOS + BLINKING HEARTS ================= -->
   <section id="screen-photos" class="screen">
     <div class="diwali-hearts-row" aria-label="Blinking Pixel Hearts">
       <svg class="pixel-heart h1" viewBox="0 0 13 12">
@@ -1292,7 +1287,7 @@
     <div class="award-inner">
       <h2 class="award-heading" id="awardTitle">BEST SQUAD AWARD 2027</h2>
       <p class="award-sub">this award is proudly presented to:</p>
-      <div class="award-recipient" id="awardName">Khushi, Zeshan, Saksham, Ayanokoji &amp; Shubham</div>
+      <div class="award-recipient" id="awardName">Khushi, Zeshan, Saksham, Bishnu, Shubham &amp; Chiku</div>
       <div class="award-divider"></div>
       <p class="award-desc" id="awardDesc"></p>
 
@@ -1315,21 +1310,22 @@
        CUSTOM DATA CONFIG (Yahan se kuch bhi edit kar sakte ho)
        ===================================================================== */
     const CONFIG = {
-      // 1. Paancho doston ke cards (1.jpg–5.jpg upload nahi karoge to stylish VIP cards dikhenge!)
+      // 1. Saare 6 doston ke cards (1.jpg–6.jpg upload nahi karoge to stylish VIP cards dikhenge!)
       squadMembers: [
-        { name: "Khushi",    photo: "1.jpg", emoji: "✨", role: "Main Character",  bg: "linear-gradient(145deg, #c84b72, #f58aa8)" },
-        { name: "Zeshan",    photo: "2.jpg", emoji: "🔥", role: "Vibe Creator",    bg: "linear-gradient(145deg, #2b5876, #4e4376)" },
-        { name: "Saksham",   photo: "3.jpg", emoji: "⚡", role: "Day-One Legend",  bg: "linear-gradient(145deg, #d96b27, #f5b942)" },
-        { name: "Ayanokoji", photo: "4.jpg", emoji: "♟️", role: "The Mastermind",  bg: "linear-gradient(145deg, #1f1c2c, #6a3093)" },
-        { name: "Shubham",   photo: "5.jpg", emoji: "🌟", role: "Pure Good Vibes", bg: "linear-gradient(145deg, #0d9488, #2dd4bf)" }
+        { name: "Khushi",  photo: "1.jpg", emoji: "✨", role: "Main Character",  bg: "linear-gradient(145deg, #c84b72, #f58aa8)" },
+        { name: "Zeshan",  photo: "2.jpg", emoji: "🔥", role: "Vibe Creator",    bg: "linear-gradient(145deg, #2b5876, #4e4376)" },
+        { name: "Saksham", photo: "3.jpg", emoji: "⚡", role: "Day-One Legend",  bg: "linear-gradient(145deg, #d96b27, #f5b942)" },
+        { name: "Bishnu",  photo: "4.jpg", emoji: "👑", role: "Real OG",         bg: "linear-gradient(145deg, #1f1c2c, #6a3093)" },
+        { name: "Shubham", photo: "5.jpg", emoji: "🌟", role: "Pure Good Vibes", bg: "linear-gradient(145deg, #0d9488, #2dd4bf)" },
+        { name: "Chiku",   photo: "6.jpg", emoji: "💫", role: "Chaos & Fun",     bg: "linear-gradient(145deg, #e11d48, #fb7185)" }
       ],
-      photoCaption: "Cheers to 2027 with Khushi, Zeshan, Saksham, Ayanokoji & Shubham! ✨🥂",
+      photoCaption: "Cheers to 2027 with Khushi, Zeshan, Saksham, Bishnu, Shubham & Chiku! ✨🥂",
 
       // 2. New Year 2027 Wishes Slideshow
       letterSlideSpeedMs: 1800,
       letterSlides: [
         "Happy New Year 2027 to the best squad ever! 🎆",
-        "Khushi, Zeshan, Saksham, Ayanokoji & Shubham — 2026 was iconic because of you all.",
+        "Khushi, Zeshan, Saksham, Bishnu, Shubham & Chiku — 2026 was iconic because of you all.",
         "From crazy late-night chats to non-stop laughs and endless chaos,",
         "every single memory with this group is pure gold. ✨",
         "May 2027 bring big wins, zero stress, and even crazier adventures!",
@@ -1346,19 +1342,19 @@
         "Khushi's vibe",
         "Zeshan's energy",
         "Saksham's loyalty",
-        "Ayanokoji IQ",
+        "Bishnu's style",
         "Shubham's swag",
+        "Chiku's masti",
         "Late night GC",
         "Non-stop laughs",
         "2027 goals",
-        "Best memories",
         "Squad 4L <3"
       ],
       jarAutoTexts: ["HAPPY 2027!", "BEST SQUAD", "NO FAKE VIBES", "FOREVER <3"],
 
       // 5. Award Certificate
       awardTitle: "BEST SQUAD AWARD 2027",
-      awardName: "Khushi, Zeshan, Saksham, Ayanokoji & Shubham",
+      awardName: "Khushi, Zeshan, Saksham, Bishnu, Shubham & Chiku",
       awardMessage: "Thank you for making 2026 unforgettable with all the laughs, late-night talks, and real support. Here's to crushing every goal together and making 2027 legendary!"
     };
 
@@ -1560,7 +1556,7 @@
     }
 
     /* =====================================================================
-       SCREEN 5: 5 SQUAD CARDS / PHOTOS + DIWALI BLINKING HEARTS
+       SCREEN 5: 6 SQUAD CARDS / PHOTOS + DIWALI BLINKING HEARTS
        ===================================================================== */
     const photoStrip = document.getElementById("photoStrip");
     CONFIG.squadMembers.forEach((member) => {
